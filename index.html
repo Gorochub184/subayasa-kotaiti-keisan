@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>素早さ個体値計算</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 背景タイル -->
+  <div id="trickroom"></div>
+
+  <!-- ⚪ 白いカード部分） -->
+  <div id="input-area">
+
+  <h2>素早さ個体値計算</h2>
+
+  <p>
+    種族値: <input id="base" type="number" value=""><br>
+    レベル: <input id="level" type="number" value="50"><br>
+    性格補正:
+    <select id="nature">
+      <option value="1">等倍</option>
+      <option value="1.1">上昇</option>
+      <option value="0.9">下降</option>
+    </select><br>
+    努力値: <input id="ev" type="number" value="0"><br>　
+    実数値: <input id="actual" type="number" value="">
+  </p>
+
+  <button onclick="calc()">個体値計算</button>
+
+  <p id="result"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
